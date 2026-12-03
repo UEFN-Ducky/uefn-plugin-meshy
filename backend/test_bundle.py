@@ -110,7 +110,10 @@ def test_shared_workflows_match_tripo():
 
 def test_bundle_validates_in_the_app():
     try:
-        from backend.automations.templates import bundle_of
+        try:
+            from backend.plugin_api import bundle_of
+        except ImportError:  # app older than backend.plugin_api
+            from backend.automations.templates import bundle_of
     except ImportError:  # plugin repo alone: the app's own check isn't here
         pytest.skip("app not importable")
     bundle = bundle_of(ROW)
