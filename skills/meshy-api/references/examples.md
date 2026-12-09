@@ -13,7 +13,7 @@ meshy_discover_search(query="wooden treasure chest", limit=8)
 # paste chat_links in chat — user previews on meshy.ai
 # if they pick one: they download FREE GLB/FBX in browser → local path:
 # FIRST: get_project_info() → content_root (e.g. /MyProject/)
-meshy_import_to_uefn(url_or_path="C:/Users/.../chest.glb", destination_path="/MyProject/Meshy/Props")
+meshy_import_to_uefn(url_or_path="%USERPROFILE%/Downloads/chest.glb", destination_path="/MyProject/Meshy/Props")
 # or omit destination_path / pass "" → relative "Meshy" (listener pins)
 # only if they reject free matches:
 meshy_balance()
@@ -91,7 +91,7 @@ meshy_import_to_uefn(url_or_path="<fbx url>", destination_path="/MyProject/Meshy
 
 ```
 # paid: meshy_balance() → ducky_ask_user → then:
-meshy_image_to_3d(image="C:/Users/me/refs/prop.png", confirm_spend=true, wait=true)
+meshy_image_to_3d(image="%USERPROFILE%/Pictures/refs/prop.png", confirm_spend=true, wait=true)
 ```
 
 ## Preview then refine separately
